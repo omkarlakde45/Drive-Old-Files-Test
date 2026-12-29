@@ -1,0 +1,35 @@
+# Google Drive credentials
+credentials.json
+token.json
+
+# Private Drive metadata and downloaded files
+drive_files.json
+downloads/
+Google_Drive_Old_Files_Test.zip
+
+# Rclone binaries
+rclone-v*/
+*.exe
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Generated private data
+old_files_before_2025.csv
+rclone_old_files.txt
